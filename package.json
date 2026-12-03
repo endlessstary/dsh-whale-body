@@ -1,0 +1,41 @@
+{
+  "name": "dsh-whale-body",
+  "version": "0.0.1",
+  "description": "鲸躯构架：大肥鱼的「身」—— 眼（看视频、逛吧）、手（评论、回复、发帖）、尾（想去就去）、一本统一日记。现在是占位版本，只把名字占住，功能按契约一版一版长。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "whale-body",
+    "bilibili",
+    "tieba",
+    "qq"
+  ],
+  "author": "琉璃千忆的运维（endlessstary）",
+  "license": "MIT",
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/endlessstary/dsh-whale-body.git"
+  },
+  "homepage": "https://github.com/endlessstary/dsh-whale-body#readme"
+}
